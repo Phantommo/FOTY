@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  margin-left: 1em;
+}
+a:hover {
+  text-decoration: underline;
+}
+a img.icon {
+  display: inline-block;
+  height: 1em;
+  margin: 0 0 -0.1em 0.3em;
+}
+.movie {
+  text-shadow: 1px 3px 3px #00000036;
+  color: #ffffffc0;
+  background: linear-gradient(to bottom, #f5f5f520, #f5f5f570, #f5f5f540);
+  background-size: 100% 200%;
+  background-position: 0 0;
+  border-radius: 12px;
+  box-shadow: 3px 5px 3px #00000056;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  float: right;
+  padding: 0.5rem;
+  transition: transform 0.3s;
+  height: 100%;
+}
+
+a {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+.movie:hover {
+  background-position: 0 100%; /* shift gradient to show bottom part */
+  transform: scale(1.02, 1.02);
+}
+.score {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: auto;
+}
+.date {
+  color: #ffffffc0;
+  margin-top: auto;
+  background-image: linear-gradient(#ffb7ff10, #00000030);
+  box-shadow: 3px 5px 3px #00000056;
+  border-radius: 6px;
+  font-weight: 900;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  padding: 0 40% 0 40%;
+  text-shadow: 1px 3px 3px #00000056;
+}
+
+.score svg {
+  transform: rotate(-90deg);
+}
+
+.score .bg {
+  fill: none;
+  stroke: #ddd;
+  opacity: 0.2;
+}
+
+.score .progress {
+  fill: none;
+  stroke: #4caf50; /* green progress color */
+  transition: stroke-dashoffset 0.35s;
+  stroke-linecap: round;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* space between score and genres */
+  margin-top: auto;
+}
+.score-text {
+  position: absolute;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  font-size: 1.3rem;
+  text-shadow: 2px 3px 3px #00000086;
+}
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.1em;
+}
+.genre {
+  display: inline-block;
+  padding: 0.05em 0.3em;
+  background-color: #00000016;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+.pageBody {
+  background: linear-gradient(-45deg, #2b150f, #38101f, #04141a, #093d32);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.mainTitle {
+  margin: auto;
+  text-align: center;
+  font-size: 2rem;
+  color: #ffffffd0;
+  margin-top: 2rem;
+}
+.moviePage {
+  text-shadow: 1px 3px 3px #00000036;
+  color: #ffffffc0;
+  background-image: linear-gradient(#ffb7ff50, #5a565950);
+  margin: 2%;
+  background-position: 0 0;
+  border-radius: 12px;
+  box-shadow: 3px 5px 3px #00000056;
+  padding: 2rem;
+  display: flex;
+}
+.pageTitle {
+  font-size: 2rem;
+}
+.pageHeader {
+  background: linear-gradient(to bottom, #05050520, #05050570, #f5f5f520);
+  background-size: 100% 200%;
+  background-position: 0 0;
+  padding: 1rem;
+  border-radius: 12px;
+  transition: background-position 1s;
+  width: min-content;
+  text-align: center;
+}
+.pageHeader:hover {
+  background-position: 0 100%;
+}
+.overview {
+  background: linear-gradient(to bottom, #05050520, #05050570, #f5f5f520);
+  background-size: 100% 200%;
+  background-position: 0 0;
+  margin-left: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  transition: background-position 1s;
+  text-align: left;
+  padding: 1rem;
+}
+/* Search + Filter Controls */
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.searchBar {
+  display: flex;
+  gap: 10px;
+}
+
+.searchInput {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+.searchButton {
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #0f9d58;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.searchButton:hover {
+  background-color: #0c7a45;
+}
+
+.filterSort {
+  display: flex;
+  gap: 10px;
+}
+
+.yearFilter,
+.sortSelect {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
